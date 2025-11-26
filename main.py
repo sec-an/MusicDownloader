@@ -1,8 +1,5 @@
 from utils import *
-import kugou
-import bilibili
-import netease
-import qq
+from platforms import bilibili, kugou, netease, qq
 
 
 def print_platform():

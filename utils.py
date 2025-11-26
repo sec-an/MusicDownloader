@@ -260,3 +260,16 @@ def get_parameter_value(url, param_name) -> str:
         return param_value[0]
     else:
         return ''
+
+def get_path_value(url, index) -> str:
+    """
+    获取url中的指定位置的路径
+    :param url:
+    :param index:
+    :return:
+    """
+    try:
+        return url.split("/")[index]
+    except Exception as e:
+        print(e)
+        return ''

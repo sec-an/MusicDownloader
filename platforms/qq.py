@@ -121,6 +121,8 @@ class QQ(Music):
     def is_song_list_url(keyword: str) -> StrInt:
         if keyword.startswith("https://i.y.qq.com/n2/m/share/details/taoge.html"):
             return get_parameter_value(keyword, "id")
+        elif keyword.startswith("https://y.qq.com/n/ryqq_v2/playlist/"):
+            return get_path_value(keyword, -1)
         else:
             return ''
 
